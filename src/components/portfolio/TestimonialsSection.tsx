@@ -29,43 +29,33 @@ interface FeaturedTestimonialProps {
 
 const testimonials = [
   {
-    content: "As a Full Stack Developer Intern at Skill Academy, Affan showcased strong technical skills, creativity, and a problem-solving mindset that added real value to projects",
-    author: "Suman Raj Gupta",
-    role: "Senior Developer 2 ",
-    company: "Testbook",
+    content: "Haneet is an exceptional backend engineer who consistently delivers high-quality, production-ready systems. His work on our microservices architecture and automation pipelines significantly improved both performance and reliability.",
+    author: "Engineering Manager",
+    role: "Engineering Manager",
+    company: "Surepass Technologies",
     rating: 5,
-    project: "Events based Web App",
-    avatar: "SG",
+    project: "SureReach Platform",
+    avatar: "EM",
     featured: true
   },
   {
-    content: "Affan is an exceptional full stack developer! He delivered a complex project for us using React, Node.js, and MongoDB with remarkable efficiency. His ability to solve problems quickly and write clean, scalable code truly impressed our team. He is reliable, proactive, and always ensures the work is of the highest standard.",
-    author: "Emily Carter",
-    role: "Product Manager",
-    company: "Freelancer Client",
+    content: "Haneet built our data ingestion pipelines from scratch and delivered well beyond expectations. Clean code, great documentation, and the system has been running flawlessly in production ever since.",
+    author: "Product Lead",
+    role: "Product Lead",
+    company: "Surepass Technologies",
     rating: 5,
-    project: "End to End Development",
-    avatar: "EC"
+    project: "Company MasterData System",
+    avatar: "PL"
   },
   {
-    content: "Affan made a strong impact during his internship as a Frontend Developer. He quickly adapted to our tech stack and contributed to building responsive, user-friendly interfaces using React.js, HTML, CSS, and JavaScript. His eagerness to learn, problem-solving mindset, and ability to deliver tasks on time made him a valuable part of our team. ",
-    author: "Deven Rathod",
-    role: "Founder ",
-    company: "DeveloperSpot",
+    content: "Working with Haneet has been a great experience. He understands complex system requirements quickly and translates them into reliable, scalable backend solutions with minimal back-and-forth.",
+    author: "Senior Developer",
+    role: "Senior Developer",
+    company: "NeuVior",
     rating: 5,
-    project: "Frontend Application Development",
-    avatar: "DR"
+    project: "Backend API Development",
+    avatar: "SD"
   },
-  {
-    content: "It was a pleasure working with Affan. He developed our e-commerce platform end-to-end, integrating secure payments, user dashboards, and API services seamlessly. His attention to detail, excellent communication, and commitment to deadlines made the entire process smooth and stress-free. Highly recommended!",
-    author: "Michael Brown",
-    role: "Founder",
-    company: "Startup Client",
-    rating: 5,
-    project: "E-Commerce Platform",
-    avatar: "MB"
-  },
-
 ];
 
 const TestimonialCard = ({ testimonial, index, isHovered, onHover }: TestimonialCardProps) => {

@@ -15,18 +15,20 @@ export default function AboutSection() {
       <h2 className="text-2xl font-bold mb-6">About</h2>
       <div className="max-w-none">
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-          Hello, World! I am Affanraza Sk — a passionate Full Stack Developer & AI enthusiast
-          dedicated to creating high-performance, user-centric software solutions with intuitive and engaging designs.
+          Hello, World! I am Haneet Singh — a Software Engineer passionate about building scalable systems,
+          intelligent automation platforms, and high-performance backend architectures. I enjoy solving complex
+          engineering problems and designing reliable systems that process large volumes of data efficiently.
         </p>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-          With 1 years of experience, I specialize in building scalable web and mobile applications using
-          React, Next.js, TypeScript, and modern development technologies. I thrive on turning complex problems
-          into elegant solutions that users love.
+          With 3+ years of experience developing backend and full-stack applications, my work focuses on
+          Python-based systems using FastAPI, Flask, Celery, Redis, and MongoDB, along with React for frontend
+          interfaces. I have built distributed microservices, AI-powered automation pipelines, and REST APIs
+          that process thousands of records daily.
         </p>
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-          Beyond work, I love exploring emerging technologies, contributing to open-source projects, and
-          mentoring aspiring developers. I believe in continuous learning and staying at the forefront of
-          technological innovation.
+          Beyond development work, I enjoy studying system design, distributed architectures, and AI-driven
+          systems. I focus on writing clean, scalable code and building production-ready systems that can
+          handle real-world workloads.
         </p>
       </div>
     </motion.section>

@@ -24,64 +24,47 @@ type Certificate = {
 
 const certifications: Certificate[] = [
   {
-    title: "FULL STACK DEVELOPMENT CAREER PROGRAM (CHATGPT INCLUDED)",
-    provider: "LeapLabs",
-    platform: "Testbook(Skill Academy)",
-    issued: "July 2024",
-    credentialId: "FSDCP2892",
-    skills: ["Full Stack Development", "MERN Stack", "ChatGPT","Use of AI tools","AI Integration"],
+    title: "Python for Data Science, AI & Development",
+    provider: "IBM",
+    platform: "Coursera",
+    issued: "2023",
+    credentialId: "IBM-PY-DS-AI",
+    skills: ["Python", "Data Science", "AI Fundamentals", "Pandas", "NumPy"],
     providerIcon: "solar:cup-star-bold",
     platformIcon: "",
     color: "from-blue-500 to-blue-600",
-    certificatePreview: "/certificates/FSDCP2892.jpeg",
+    certificatePreview: "/certificates/placeholder.png",
     providerIconSize: 55,
     platformIconSize: 88
   },
   {
-    title: "React.js Essentials Bootcamp ",
-    provider: "GDG MAD, ITM Edutech ",
-    platform: "Lets Upgrade",
-    issued: "March 2023",
-    credentialId: "LUERJSFEB123208",
-    skills: ["Core React Fundamentals","API integration","React.js", "UI & Styling","Redux", "Open Source"],
+    title: "Backend Development with FastAPI",
+    provider: "Udemy",
+    platform: "Udemy",
+    issued: "2023",
+    credentialId: "UDEMY-FASTAPI-BE",
+    skills: ["FastAPI", "Python", "REST APIs", "Async Programming", "SQLAlchemy"],
     providerIcon: "solar:cup-star-bold",
     platformIcon: "",
-    color: "from-blue-500 to-blue-600",
-    certificatePreview: "/certificates/LUERJSFEB123208.jpg",
+    color: "from-green-500 to-green-600",
+    certificatePreview: "/certificates/placeholder.png",
     providerIconSize: 55,
     platformIconSize: 88
   },
   {
-    title: "Responsive Web Design",
-    provider: "Free Code Camp",
-    platform: "Free Code Camp",
-    issued: "June 2023",
-    credentialId: "Affanraza_0212",
-    skills: ["JavaScript", "HTML5", "CSS3", "Responsive Web Design","Grid and Flexbox"],
+    title: "Docker & Kubernetes: The Practical Guide",
+    provider: "Udemy",
+    platform: "Udemy",
+    issued: "2024",
+    credentialId: "UDEMY-DOCKER-K8S",
+    skills: ["Docker", "Kubernetes", "Containerization", "Microservices", "DevOps"],
     providerIcon: "solar:cup-star-bold",
     platformIcon: "",
-    color: "from-blue-500 to-blue-600",
-    certificatePreview: "/certificates/Affanraza_0212.png",
+    color: "from-teal-500 to-teal-600",
+    certificatePreview: "/certificates/placeholder.png",
     providerIconSize: 55,
     platformIconSize: 88
   },
- {
-    title: "C++ Course :Learn the Essentials",
-    provider: "Scaler Academy",
-    platform: "Scaler Academy",
-    issued: "Oct 2023",
-    credentialId: "Affanraza_0212",
-    skills: ["C++","Data Structures","Algorithms","OOPs Concepts"],
-    providerIcon: "solar:cup-star-bold",
-    platformIcon: "",
-    color: "from-blue-500 to-blue-600",
-    certificatePreview: "/certificates/Cplusplus.png",
-    providerIconSize: 55,
-    platformIconSize: 88
-  },
-
- 
-  
 ];
 
 export default function CertificationsSection() {

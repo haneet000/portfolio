@@ -7,107 +7,151 @@ import SectionHeader from "./SectionHeader";
 
 const projects = [
   {
-    title: "Affan-me.dev",
-    subtitle: "Personal Portfolio Website",
-    description: "A personal portfolio website showcasing my projects, skills, and experience.",
+    title: "SureReach Platform",
+    subtitle: "Enterprise Automation & Data Intelligence Platform",
+    description: "A scalable enterprise platform for automated company intelligence extraction and verification, processing thousands of records daily with high reliability and throughput.",
     features: [
-      "Responsive design for all devices",
-      "Smooth animations and clean UI",
-      "Project showcase with live links",
-      "Blog/updates section",
-      "Contact form with email integration",
-      "SEO-friendly structure",
-      "Social media links and GitHub/LinkedIn integration for professional branding"
+      "Distributed microservices architecture for horizontal scalability",
+      "Automated company intelligence extraction from multiple data sources",
+      "Real-time data verification pipelines using Celery and Redis",
+      "JWT authentication and role-based access control (RBAC)",
+      "Docker-based containerized deployment for reliability",
+      "REST APIs serving enterprise clients with low latency",
+      "Background job queuing and scheduling with Celery workers"
     ],
     deliverables: [
-      "Production-ready portfolio deployed online",
-      "Central hub for projects, skills, and certifications",
-      "Filterable and dynamic project listings",
-      "Easy content updates",
-      "Optional private project demos",
-      "Integrated analytics for tracking"
+      "Production-ready enterprise automation platform",
+      "50% reduction in API latency through caching optimization",
+      "80% improvement in automation accuracy",
+      "Scalable microservices handling 10K+ records daily",
+      "Fully containerized infrastructure with Docker",
+      "Documented REST APIs for enterprise integrations"
     ],
-    tech: ["Next.js", "NextUI", "Tailwind CSS","TypeScript","JWT Authentication", "Framer Motion", "Vercel","Iconifyt"],
-    github: "https://github.com",
-    live: "https://affan-me.vercel.app/",
+    tech: ["Python", "FastAPI", "Celery", "Redis", "MongoDB", "React", "Docker"],
+    github: "https://github.com/haneet000",
+    live: "https://surepass.io",
     gradient: "from-blue-500 to-cyan-500",
     status: "Live",
-    category: "Web Development",
+    category: "Enterprise Platform",
     highlight: "Featured",
-    timeline: "1 month",
-    clientType: "Personal Project"
+    timeline: "1 year",
+    clientType: "Enterprise"
   },
   {
-    title: "ResumPro.ai",
-    subtitle: "AI-Powered Resume Builder",
-    description: "An intelligent web application that enables users to create professional, ATS-friendly resumes in minutes using AI-driven content generation. Offers customizable templates, live previews, and seamless sharing options.",
+    title: "Company MasterData System",
+    subtitle: "Regulatory Data Aggregation Platform",
+    description: "Unified backend platform integrating MCA, GST, DIN and other regulatory datasets to provide consolidated company intelligence for enterprise clients.",
     features: [
-      "Secure user authentication with JWT-based Sign In / Sign Up",
-      "Create new resumes from scratch with AI-powered suggestions",
-      "Live preview and shareable resume links for instant access",
-      "Upload profile photos with automatic background removal",
-      "Multiple professional resume templates with easy customization",
-      "Manage multiple resumes with add, edit, and delete functionality",
-      "AI-assisted resume optimization to improve ATS compliance and clarity"
+      "Aggregation of MCA, GST, DIN and other regulatory datasets",
+      "Automated data ingestion and normalization pipelines",
+      "High-performance search APIs over large datasets",
+      "Background processing with Celery for heavy data tasks",
+      "Redis caching for frequently accessed regulatory data",
+      "Comprehensive REST APIs for downstream systems"
     ],
     deliverables: [
-      "Production-ready, fully functional AI resume builder",
-      "Central platform for creating, editing, and sharing resumes",
-      "Real-time resume previews and live links for professional sharing",
-      "AI-driven content optimization for improved formatting, tone, and role-specific tailoring",
-      "Easy environment configuration for frontend and backend deployment",
-      "Integrated analytics for usage tracking and improvements"
+      "Unified regulatory data aggregation system",
+      "Normalized, queryable company intelligence database",
+      "High-throughput ingestion pipelines (10K+ records/day)",
+      "Low-latency search and query APIs",
+      "Automated data refresh and update workflows"
     ],
-    tech: ["Next.js", "React.js", "Tailwind CSS","Node.js","Express.js","MongoDB", "Context API/Redux","JWT Authentication", "Gemini AI API",  "Vercel"],
-    github: "https://github.com/Affanraza2002/ResumPro.ai-frontend",
-    live: "https://resumpro-ai-frontend.vercel.app/",
-    gradient: "from-green-500 to-lime-300",
-    status: "Done",
-    category: "Full Stack Development",
+    tech: ["Python", "FastAPI", "MongoDB", "Celery", "Redis"],
+    github: "https://github.com/haneet000",
+    live: "https://surepass.io",
+    gradient: "from-green-500 to-emerald-400",
+    status: "Deployed",
+    category: "Backend Platform",
     highlight: "Featured",
-    timeline: "1 month",
+    timeline: "6 months",
+    clientType: "Enterprise"
+  },
+  {
+    title: "AI Playground",
+    subtitle: "AI Document & Image Data Extraction Platform",
+    description: "AI-powered system that extracts structured data from images, PDFs, and documents using OCR and LLM models, enabling intelligent document processing at scale.",
+    features: [
+      "OCR-based text extraction from images and scanned documents",
+      "LLM-powered structured data parsing and extraction",
+      "Support for multiple document formats (PDF, JPG, PNG)",
+      "REST API integration for document processing pipelines",
+      "Configurable extraction schemas for different document types",
+      "Async processing for large document batches"
+    ],
+    deliverables: [
+      "AI-powered document intelligence extraction system",
+      "Scalable document processing pipeline",
+      "Structured JSON output from unstructured documents",
+      "REST APIs for integration with downstream systems",
+      "Support for custom extraction schemas"
+    ],
+    tech: ["Python", "FastAPI", "OpenAI", "OCR", "Machine Learning", "React"],
+    github: "https://github.com/haneet000",
+    live: "#",
+    gradient: "from-teal-500 to-cyan-400",
+    status: "In Progress",
+    category: "AI Project",
+    highlight: "Upcoming",
+    timeline: "3 months",
+    clientType: "Internal"
+  },
+  {
+    title: "ATS Resume Ranker",
+    subtitle: "AI Resume Scoring Platform",
+    description: "Machine learning system that analyzes resumes against job descriptions and generates ATS compatibility scores, helping candidates optimize their resumes.",
+    features: [
+      "NLP-based resume parsing and skill extraction",
+      "ATS compatibility scoring using ML models",
+      "Job description vs resume matching algorithm",
+      "Keyword density analysis and gap identification",
+      "REST API for resume ranking integration"
+    ],
+    deliverables: [
+      "Resume ATS scoring and ranking system",
+      "ML model for job-resume compatibility analysis",
+      "Keyword and skill gap analysis reports",
+      "REST API for integration with hiring platforms"
+    ],
+    tech: ["Python", "FastAPI", "Scikit-learn", "NLP", "React"],
+    github: "https://github.com/haneet000",
+    live: "#",
+    gradient: "from-purple-500 to-pink-400",
+    status: "Done",
+    category: "AI Project",
+    highlight: "Featured",
+    timeline: "2 months",
     clientType: "Personal Project"
   },
   {
-  title: "Prepify AI",
-  subtitle: "AI-Powered Interview Preparation Platform",
-  description: "An intelligent platform that helps candidates master interviews through personalized AI-driven practice sessions, mock interviews ques, real-time feedback, and performance tracking.",
-  features: [
-    "Role-specific mock interviews with AI-generated questions",
-    "Automated feedback and performance scoring",
-    "AI-driven practice sessions with real-time feedback",
-    "Customizable question sets and templates",
-    "Resume-based question personalization",
-    "Company-specific question packs",
-  ],
-  deliverables: [
-    "Fully functional AI-powered interview prep web app",
-    "Interactive dashboard for users to track improvement",
-    "Secure user authentication and data management",
-    "Responsive design optimized for all devices",
-    "MVP-ready deployment with growth-focused architecture",
-
-  ],
-  tech: [
-    "MongoDB",
-    "Express.js",
-    "React",
-    "Node.js",
-    "Gemini AI",
-    "JWT Authentication",
-    "Tailwind CSS"
-  ],
-  github: "https://github.com/Affanraza2002/Prepify_AI-frontend", // replace with actual repo link
-  live: "https://ai-prepify.vercel.app/", // replace with actual deployment link
-  gradient: "from-teal-500 to-cyan-400",
-  status: "Deployed",
-  category: "AI SaaS / EdTech",
-  highlight: "Upcoming",
-  timeline: "2 months",
-  clientType: "SAAS (Self Hosted)"
-},
-  
+    title: "PHARMORIS Platform",
+    subtitle: "Pharmaceutical Regulatory Automation System",
+    description: "Backend automation platform ensuring regulatory data consistency and compliance using deterministic workflows, SHA-256 integrity verification, and automated validation pipelines.",
+    features: [
+      "Deterministic regulatory data validation workflows",
+      "SHA-256 based data integrity verification",
+      "Automated compliance checking pipelines",
+      "Data consistency enforcement across regulatory datasets",
+      "Audit trail generation for regulatory submissions"
+    ],
+    deliverables: [
+      "Regulatory data consistency automation system",
+      "SHA-256 integrity verification pipeline",
+      "Automated compliance validation workflows",
+      "Audit-ready data trail generation"
+    ],
+    tech: ["Python", "Automation Pipelines", "Data Validation", "SHA-256"],
+    github: "https://github.com/haneet000",
+    live: "#",
+    gradient: "from-orange-500 to-red-400",
+    status: "Done",
+    category: "Enterprise Platform",
+    highlight: "Featured",
+    timeline: "3 months",
+    clientType: "Enterprise"
+  },
 ];
+
+
 
 export default function ProjectsSection() {
   const containerVariants = {

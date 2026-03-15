@@ -10,10 +10,11 @@ export default function TypewriterRole() {
 
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const roles = [
-    "Full Stack Developer",
     "Software Engineer",
-    "Frontend Developer",
-    "AI Enthusiast"
+    "Backend Engineer",
+    "Full Stack Engineer",
+    "AI Systems Engineer",
+    "Microservices Engineer"
   ];
 
   // Typewriter effect

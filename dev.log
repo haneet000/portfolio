@@ -1,0 +1,27 @@
+
+> portfolio@0.1.0 dev
+> next dev --turbopack
+
+   ▲ Next.js 15.3.8 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.34:3000
+
+ ✓ Starting...
+ ✓ Ready in 1180ms
+ ○ Compiling / ...
+Browserslist: browsers data (caniuse-lite) is 10 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled / in 5.5s
+ HEAD / 200 in 6236ms
+ GET / 200 in 896ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 4.3s
+ GET /favicon.ico?favicon.079f5504.ico 200 in 4700ms
+ GET / 200 in 682ms
+ GET / 200 in 796ms
+ GET / 200 in 415ms
+ GET / 200 in 310ms
+ GET / 200 in 125ms
+ GET /favicon.ico 200 in 268ms
+ ✓ Compiled in 569ms

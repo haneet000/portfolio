@@ -1,4 +1,4 @@
-# 🚀 Affanraza Shaikh - Portfolio
+# 🚀 Haneet Singh - Portfolio
 
 A stunning, modern portfolio website built with cutting-edge technologies and beautiful animations inspired by Aceternity UI design principles.
 
@@ -70,12 +70,11 @@ A stunning, modern portfolio website built with cutting-edge technologies and be
 
 ## 👨‍💻 Author
 
-**Affanraza Shaikh**
+**Haneet Singh**
 
-- Portfolio: [https://meaffan.vercel.app/](https://meaffan.vercel.app/)
-- GitHub: [@Affanraza2002](https://github.com/Affanraza2002)
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/affanraza202/)
-- Email: razaaffan08@gmail.com
+- GitHub: [@haneet000](https://github.com/haneet000)
+- LinkedIn: [LinkedIn](https://linkedin.com/in/haneet-singh0)
+- Email: haneets18@gmail.com
 
 
 **Made with ❤️ and cutting-edge web technologies**

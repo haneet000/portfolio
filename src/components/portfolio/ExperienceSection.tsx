@@ -6,58 +6,58 @@ import SectionHeader from "./SectionHeader";
 
 const experience = [
   {
-    role: "Full Stack Developer (Frontend Lead)",
-    company: "NEUVIOR Pharmaceutical ltd.",
-    period: "Nov 2025- Present",
-    type: "Full Time ",
-    companyIcon: "mdi:pill-multiple",
+    role: "Software Engineer",
+    company: "NeuVior",
+    period: "Nov 2025 – Present",
+    type: "Full Time",
+    companyIcon: "mdi:server-network",
     companyColor: "from-amber-500 to-amber-600",
     companyNameColor: "text-amber-600 dark:text-amber-400",
-
-    description: "Leading frontend architecture to build scalable, high-performance web applications in the pharmaceutical domain, while collaborating cross-functionally to ensure seamless integrations and exceptional user experience.",
+    description: "Working on scalable backend systems and AI-powered automation platforms, designing distributed architectures and production-grade APIs for enterprise workloads.",
     achievements: [
-      "Leading frontend development for a high-performance, scalable pharmaceutical web application.",
-      "Designing pixel-perfect, responsive UI with strong focus on performance and user experience.",
-      "Implementing secure JWT authentication and seamless REST API integrations.",
-      "Establishing clean code standards and frontend best practices to ensure long-term scalability."
+      "Architecting scalable backend APIs using FastAPI and Flask",
+      "Designing distributed data processing pipelines for AI systems",
+      "Implementing containerized microservices using Docker",
+      "Building production-grade APIs with JWT authentication and RBAC"
     ],
-    technologies: ["JavaScript", "React", "Next.js", "Tailwind CSS", "Docker", "Axios", "MSW", "JWT", "Figma", "Git", "REST APIs"]
+    technologies: ["Python", "FastAPI", "Flask", "Docker", "JWT", "Distributed Systems"]
   },
   {
-    role: "Full Stack Web Developer Intern",
-    company: "Leaplabs, Skill Academy (Testbook)",
-    period: "Jan 2024- July 2024",
-    type: "Full-time",
+    role: "Software Engineer",
+    company: "Surepass Technologies Pvt Ltd",
+    period: "May 2024 – Nov 2025",
+    type: "Full Time",
     companyColor: "from-green-500 to-green-600",
     companyNameColor: "text-green-600 dark:text-green-400",
-    companyIcon: "mdi:code",
-    description: "Contributed to the development of full stack applications by building robust backends, interactive frontends, and secure integrations. Focused on performance, scalability, and delivering real-world solutions for educational platforms.",
+    companyIcon: "mdi:database-cog",
+    description: "Developed scalable microservices and automation systems for the SureReach enterprise platform, driving significant improvements in latency, throughput, and automation accuracy.",
     achievements: [
-      "Successfully implemented end-to-end features across frontend and backend modules",
-      "Consistently praised for problem-solving, adaptability, and collaborative teamwork",
-      "Earned recognition for writing efficient, maintainable, and production-ready code",
-      "Ensured active monitoring for integration issues"
+      "Designed microservices architecture for the SureReach automation platform",
+      "Built distributed backend services using FastAPI, Celery, and Redis",
+      "Reduced API latency by 50% through caching and optimization",
+      "Improved automation accuracy by 80% with scalable verification pipelines"
     ],
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "JavaScript", "MySQL", "REST APIs",]
+    technologies: ["Python", "FastAPI", "Celery", "Redis", "MongoDB", "Docker"]
   },
   {
-    role: "Frontend Developer Intern",
-    company: "DeveloperSpot",
-    period: "Aug 2023-Nov 2023",
-    type: "Freelance ",
+    role: "Associate Software Engineer",
+    company: "Surepass Technologies Pvt Ltd",
+    period: "May 2023 – Apr 2024",
+    type: "Full Time",
     companyIcon: "mdi:code-braces",
     companyColor: "from-blue-500 to-blue-600",
     companyNameColor: "text-blue-600 dark:text-blue-400",
-    description: "Delivered responsive and scalable web solutions across diverse domains, focusing on modern UI/UX, performance optimization, and seamless integrations with backend services.",
+    description: "Developed REST APIs and backend ingestion pipelines powering enterprise data workflows, handling thousands of records daily with high reliability and throughput.",
     achievements: [
-      "Completed 10+ frontend projects emphasizing responsive and user-friendly layouts",
-      "Achieved recognition for delivering pixel-perfect designs with high performance",
-      "Consistently praised for creativity, quick learning, and strong communication",
-      "Earned repeated trust through reliability, clean code, and attention to detail"
+      "Developed REST APIs using FastAPI and Flask for enterprise data workflows",
+      "Built ingestion pipelines processing 10K+ records daily",
+      "Automated enterprise data extraction workflows end-to-end",
+      "Managed Docker-based microservices deployments"
     ],
-    technologies: ["JavaScript", "React", "Next.js", "Tailwind CSS", "Figma", "Git", "REST APIs"]
+    technologies: ["Python", "FastAPI", "Flask", "MongoDB", "Docker"]
   },
 ];
+
 
 export default function ExperienceSection() {
   const containerVariants = {
@@ -286,7 +286,7 @@ export default function ExperienceSection() {
               whileHover={{ scale: 1.05, y: -5 }}
               className="group p-6 md:p-8 rounded-xl md:rounded-2xl bg-gradient-to-br from-blue-50/50 to-blue-100/30 dark:from-blue-950/20 dark:to-blue-900/10 border border-blue-200/30 dark:border-blue-800/20 hover:border-blue-300/50 dark:hover:border-blue-600/30 transition-all duration-500"
             >
-              <div className="text-4xl md:text-5xl font-bold text-blue-600 dark:text-blue-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">2+</div>
+              <div className="text-4xl md:text-5xl font-bold text-blue-600 dark:text-blue-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">3+</div>
               <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">Years Experience</div>
             </motion.div>
 
@@ -294,16 +294,16 @@ export default function ExperienceSection() {
               whileHover={{ scale: 1.05, y: -5 }}
               className="group p-6 md:p-8 rounded-xl md:rounded-2xl bg-gradient-to-br from-green-50/50 to-green-100/30 dark:from-green-950/20 dark:to-green-900/10 border border-green-200/30 dark:border-green-800/20 hover:border-green-300/50 dark:hover:border-green-600/30 transition-all duration-500"
             >
-              <div className="text-4xl md:text-5xl font-bold text-green-600 dark:text-green-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">20+</div>
-              <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">Projects Completed</div>
+              <div className="text-4xl md:text-5xl font-bold text-green-600 dark:text-green-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">5+</div>
+              <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">Projects Delivered</div>
             </motion.div>
 
             <motion.div
               whileHover={{ scale: 1.05, y: -5 }}
               className="group p-6 md:p-8 rounded-xl md:rounded-2xl bg-gradient-to-br from-purple-50/50 to-purple-100/30 dark:from-purple-950/20 dark:to-purple-900/10 border border-purple-200/30 dark:border-purple-800/20 hover:border-purple-300/50 dark:hover:border-purple-600/30 transition-all duration-500 sm:col-span-2 lg:col-span-1"
             >
-              <div className="text-4xl md:text-5xl font-bold text-purple-600 dark:text-purple-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">90%</div>
-              <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">Success Rate</div>
+              <div className="text-4xl md:text-5xl font-bold text-purple-600 dark:text-purple-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">50%</div>
+              <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">API Latency Reduced</div>
             </motion.div>
           </div>
         </motion.div>

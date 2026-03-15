@@ -17,38 +17,45 @@ interface TechItem {
 const techStackData: Record<string, TechItem[]> = {
   "Backend": [
     {
+      name: "Python",
+      icon: "devicon:python",
+      level: "Expert",
+      category: "Backend",
+      description: "Primary language for backend services and AI",
+      yearsUsed: 3
+    },
+    {
+      name: "FastAPI",
+      icon: "devicon:fastapi",
+      level: "Expert",
+      category: "Backend",
+      description: "Building high-performance async APIs",
+      yearsUsed: 2.5
+    },
+    {
       name: "Node.js",
       icon: "devicon:nodejs",
       level: "Intermediate",
       category: "Backend",
       description: "JavaScript runtime for server-side applications",
-      yearsUsed: 1.5
+      yearsUsed: 2
     },
     {
-      name: "C++",
-      icon: "devicon:cplusplus",
-      level: "Expert",
-      category: "Backend",
-      description: "Versatile language for backend and Game Development",
-      yearsUsed: 3
-    },
-    {
-      name: "Express",
-      icon: "skill-icons:expressjs-dark",
+      name: "Flask",
+      icon: "devicon:flask",
       level: "Intermediate",
       category: "Backend",
-      description: "Fast, minimalist web framework for Node.js",
-      yearsUsed: 1.5
+      description: "Lightweight Python web framework",
+      yearsUsed: 2
     },
     {
-      name: "PHP",
-      icon: "devicon:php",
-      level: "Beginner",
+      name: "Celery",
+      icon: "devicon:celery",
+      level: "Intermediate",
       category: "Backend",
-      description: "Query language for APIs",
-      yearsUsed: 1
-    },
-    
+      description: "Distributed task queue processing",
+      yearsUsed: 1.5
+    }
   ],
   "Frontend": [
     {
@@ -57,85 +64,74 @@ const techStackData: Record<string, TechItem[]> = {
       level: "Expert",
       category: "Frontend",
       description: "Building modern, interactive user interfaces",
-      yearsUsed: 2
+      yearsUsed: 3
     },
-    
     {
       name: "Next.js",
       icon: "devicon:nextjs",
       level: "Intermediate",
       category: "Frontend",
-      description: "Full-stack React framework for production apps",
-      yearsUsed: 1
+      description: "React framework for production apps",
+      yearsUsed: 1.5
     },
     {
       name: "TypeScript",
       icon: "devicon:typescript",
       level: "Intermediate",
       category: "Frontend",
-      description: "Type-safe JavaScript for scalable applications",
-      yearsUsed: 1
-    },
-    {
-      name: "JavaScript",
-      icon: "devicon:javascript",
-      level: "Expert",
-      category: "Expert",
-      description: "Core language for web development",
-      yearsUsed: 3
+      description: "Type-safe JavaScript",
+      yearsUsed: 2
     },
     {
       name: "Tailwind CSS",
       icon: "logos:tailwindcss-icon",
       level: "Expert",
       category: "Frontend",
-      description: "Utility-first CSS framework for rapid UI development",
-      yearsUsed:  3
+      description: "Utility-first CSS framework",
+      yearsUsed: 2
     },
     {
-      name: "Angular",
-      icon: "devicon:angularjs",
+      name: "React Native",
+      icon: "skill-icons:react-dark",
       level: "Intermediate",
       category: "Frontend",
-      description: "JS framework for building dynamic web apps",
-      yearsUsed:1.5
-    },
+      description: "Cross-platform mobile development",
+      yearsUsed: 1
+    }
   ],
   "Database": [
-    
     {
       name: "MongoDB",
       icon: "devicon:mongodb",
       level: "Expert",
       category: "Database",
       description: "NoSQL document database",
+      yearsUsed: 3
+    },
+    {
+      name: "Redis",
+      icon: "devicon:redis",
+      level: "Expert",
+      category: "Database",
+      description: "In-memory caching and message broker",
       yearsUsed: 2
     },
     {
-      name: "Mongoose",
-      icon: "devicon:mongoose",
+      name: "Elasticsearch",
+      icon: "devicon:elasticsearch",
       level: "Intermediate",
       category: "Database",
-      description: " A MongoDB object data modeling library for Node.js",
-      yearsUsed: 1
+      description: "Distributed search and analytics engine",
+      yearsUsed: 1.5
     },
-
     {
-      name: "MySQL",
-      icon: "logos:mysql",
+      name: "PostgreSQL",
+      icon: "devicon:postgresql",
       level: "Intermediate",
       category: "Database",
-      description: "Popular open-source relational database",
+      description: "Open-source relational database",
       yearsUsed: 2
-    },
-    {
-      name: "Prisma",
-      icon: "skill-icons:prisma",
-      level: "Beginner",
-      category: "Database",
-      description: "Next-generation ORM for Node.js and TypeScript",
-      yearsUsed: 1
-    },
+    }
   ],
   "Cloud & DevOps": [
     {
@@ -147,20 +143,12 @@ const techStackData: Record<string, TechItem[]> = {
       yearsUsed: 2
     },
     {
-      name: "Firebase",
-      icon: "vscode-icons:file-type-firebase",
-      level: "Intermediate",
-      category: "Cloud & DevOps",
-      description: "Google's app development platform",
-      yearsUsed: 2
-    },
-    {
       name: "Docker",
       icon: "devicon:docker",
       level: "Intermediate",
       category: "Cloud & DevOps",
       description: "Containerization platform",
-      yearsUsed: 1.5
+      yearsUsed: 2
     },
     {
       name: "Git",
@@ -170,34 +158,49 @@ const techStackData: Record<string, TechItem[]> = {
       description: "Version control system",
       yearsUsed: 3
     },
+    {
+      name: "Firebase",
+      icon: "vscode-icons:file-type-firebase",
+      level: "Intermediate",
+      category: "Cloud & DevOps",
+      description: "Authentication and serverless backend",
+      yearsUsed: 1.5
+    }
   ],
   "AI & Integration": [
     {
-      name: "OpenAI",
+      name: "OpenAI API",
       icon: "simple-icons:openai",
       level: "Expert",
       category: "AI & Integration",
-      description: "AI-powered applications and chatbots",
+      description: "LLM integration and prompt engineering",
+      yearsUsed: 1.5
+    },
+    {
+      name: "NLP",
+      icon: "carbon:machine-learning-model",
+      level: "Intermediate",
+      category: "AI & Integration",
+      description: "Natural Language Processing tasks",
       yearsUsed: 1
     },
     {
-      name: "Vercel AI SDK",
-      icon: "skill-icons:vercel-light",
-      level: "Expert",
+      name: "Vector DBs",
+      icon: "carbon:data-structured",
+      level: "Intermediate",
       category: "AI & Integration",
-      description: "Building AI-powered streaming UIs",
+      description: "RAG implementations and vector search",
       yearsUsed: 1
-    },
-   
+    }
   ],
   "Tools": [
     {
-      name: "PostMan",
+      name: "Postman",
       icon: "devicon:postman",
       level: "Expert",
       category: "Tools",
-      description: "Platform for building, testing, and managing APIs",
-      yearsUsed: 2
+      description: "API testing and documentation",
+      yearsUsed: 3
     },
     {
       name: "GitHub",
@@ -206,17 +209,8 @@ const techStackData: Record<string, TechItem[]> = {
       category: "Tools",
       description: "Version Control and Hosting",
       yearsUsed: 3
-    },
-     {
-      name: "Figma",
-      icon: "devicon:figma",
-      level: "Expert",
-      category: "Tools",
-      description: "A powerful, collaborative design tool for teams",
-      yearsUsed: 3
-    },
-   
-  ],
+    }
+  ]
 };
 
 export default function TechStackSection() {

@@ -9,13 +9,13 @@ import "./globals.css";
 const inter = Space_Grotesk({ subsets: ["latin"], weight: ["500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: "Affan Raza - Full Stack Developer",
-  description: "Portfolio of Affan Raza, a passionate full-stack developer specializing in modern web technologies, React, Next.js, and innovative digital solutions.",
-  keywords: "Affan Raza, Full Stack Developer, React, Next.js, Web Development, Portfolio",
-  authors: [{ name: "Affan Raza" }],
+  title: "Haneet Singh - Software Engineer",
+  description: "Portfolio of Haneet Singh, a passionate software engineer specializing in scalable backend systems, AI platforms, and modern web technologies.",
+  keywords: "Haneet Singh, Software Engineer, Backend Developer, Full Stack, Python, Next.js, Portfolio",
+  authors: [{ name: "Haneet Singh" }],
   openGraph: {
-    title: "Affan Raza - Full Stack Developer",
-    description: "Portfolio of Affan Raza, a passionate full-stack developer specializing in modern web technologies.",
+    title: "Haneet Singh - Software Engineer",
+    description: "Portfolio of Haneet Singh, a passionate software engineer specializing in scalable backend systems.",
     type: "website",
   },
 };

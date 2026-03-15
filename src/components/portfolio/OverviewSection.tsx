@@ -109,14 +109,14 @@ export default function OverviewSection() {
                   <div>
                     <h3 className="text-xl sm:text-2xl md:text-3xl font-bold mb-3 md:mb-4 text-gray-900 dark:text-white flex items-center gap-2 md:gap-3">
                       <span className="text-2xl sm:text-3xl md:text-4xl">👋</span>
-                      Hello, I&apos;m Affanraza Sk
+                      Hello, I&apos;m Haneet Singh
                     </h3>
                     <p className="text-base md:text-lg lg:text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-4 md:mb-6">
-                      A passionate <span className="font-bold text-blue-600 dark:text-blue-400">Full Stack Developer</span> and
+                      A passionate <span className="font-bold text-blue-600 dark:text-blue-400">Software Engineer</span> and
                       <span className="font-bold text-purple-600 dark:text-purple-400">
-                        &nbsp; AI enthusiast</span> with
-                      <span className="font-bold text-green-600 dark:text-green-400"> 1+ years</span> of experience crafting
-                      digital experiences that users love.
+                        &nbsp; Backend Specialist</span> with
+                      <span className="font-bold text-green-600 dark:text-green-400"> 3+ years</span> of experience crafting
+                      scalable backend systems and AI platforms.
                     </p>
                   </div>
 
@@ -141,7 +141,7 @@ export default function OverviewSection() {
                       Core Technologies
                     </h4>
                     <div className="flex flex-wrap gap-2 md:gap-3">
-                      {["AI Integration", "React.js", "Next.js", "TypeScript", "Node.js", "C++", "AWS", "UI/UX Design","Tailwind Css","MongoDB", "Express.js"].map((skill, index) => (
+                      {["Python", "FastAPI", "React", "Next.js", "Docker", "MongoDB", "Redis", "Celery", "Flask", "TypeScript", "Distributed Systems"].map((skill, index) => (
                         <motion.span
                           key={skill}
                           initial={{ opacity: 0, scale: 0 }}
@@ -171,18 +171,17 @@ export default function OverviewSection() {
                       <Icon icon="solar:code-bold" className="text-white w-5 md:w-6 h-5 md:h-6" width={24} height={24} />
                     </div>
                     <div>
-                      <h4 className="font-bold text-gray-900 dark:text-white text-base md:text-lg">Frontend  Developer Intern</h4>
-                      <p className="text-blue-600 dark:text-blue-400 font-medium text-sm md:text-base">DeveloperSpot</p>
-                      <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 mt-1">Aug 2023 - Nov 2023</p>
+                      <h4 className="font-bold text-gray-900 dark:text-white text-base md:text-lg">Software Engineer</h4>
+                      <p className="text-blue-600 dark:text-blue-400 font-medium text-sm md:text-base">NeuVior</p>
+                      <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 mt-1">Nov 2025 - Present</p>
                     </div>
                   </div>
                   <p className="text-gray-700 dark:text-gray-300 text-xs md:text-sm leading-relaxed mb-2 md:mb-3 flex-1">
-                    
-                   Designed captivating UI/UX for Next.js & React.js projects, improving user engagement. 
+                    Working on scalable backend systems and AI-powered automation platforms for enterprise workloads.
                   </p>
                   <div className="flex items-center gap-2 text-xs md:text-sm mt-auto">
                     <Icon icon="solar:star-bold" className="text-yellow-500 w-3 md:w-4 h-3 md:h-4" width={16} height={16} />
-                    <span className="font-semibold text-green-600 dark:text-green-400">Specialized UI/UX Designs</span>
+                    <span className="font-semibold text-green-600 dark:text-green-400">Scalable Backend Systems</span>
                   </div>
                 </motion.div>
 
@@ -193,21 +192,20 @@ export default function OverviewSection() {
                 >
                   <div className="flex items-start gap-3 md:gap-4 mb-3 md:mb-4">
                     <div className="p-2 md:p-3 bg-green-500 rounded-lg md:rounded-xl shadow-lg">
-                      <Icon icon="solar:code-bold" className="text-white w-5 md:w-6 h-5 md:h-6" width={24} height={24} />
+                      <Icon icon="solar:server-square-bold" className="text-white w-5 md:w-6 h-5 md:h-6" width={24} height={24} />
                     </div>
                     <div>
-                      <h4 className="font-bold text-gray-900 dark:text-white text-base md:text-lg">Full Stack Developer Intern </h4>
-                      <p className="text-green-600 dark:text-green-400 font-medium text-sm md:text-base">Skill Academy</p>
-                      <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 mt-1">Jan 2024- July 2024</p>
+                      <h4 className="font-bold text-gray-900 dark:text-white text-base md:text-lg">Software Engineer</h4>
+                      <p className="text-green-600 dark:text-green-400 font-medium text-sm md:text-base">Surepass Technologies</p>
+                      <p className="text-xs md:text-sm text-gray-600 dark:text-gray-400 mt-1">May 2024 - Nov 2025</p>
                     </div>
                   </div>
                   <p className="text-gray-700 dark:text-gray-300 text-xs md:text-sm leading-relaxed mb-2 md:mb-3 flex-1">
-                    Delivering high-quality projects across diverse domains, specializing in web applications,
-                    API development, and cloud integrations.
+                    Developed scalable microservices and automation systems for the SureReach platform.
                   </p>
                   <div className="flex items-center gap-2 text-xs md:text-sm mt-auto">
                     <Icon icon="solar:star-bold" className="text-yellow-500 w-3 md:w-4 h-3 md:h-4" width={16} height={16} />
-                    <span className="font-semibold text-blue-600 dark:text-blue-400">API development with Integration</span>
+                    <span className="font-semibold text-blue-600 dark:text-blue-400">Microservices Architecture</span>
                   </div>
                 </motion.div>
               </div>
@@ -224,7 +222,7 @@ export default function OverviewSection() {
               </h4>
               <div className="space-y-4">
                 <motion.a
-                  href="mailto:razaaffan08@gmail.com"
+                  href="mailto:haneets18@gmail.com"
                   whileHover={{ scale: 1.02, x: 4 }}
                   whileTap={{ scale: 0.98 }}
                   className="flex items-center gap-3 p-3 rounded-lg bg-white/70 dark:bg-gray-800/30 hover:bg-white/90 dark:hover:bg-gray-800/50 transition-all duration-300 group border border-white/20 dark:border-gray-700/30"
@@ -233,7 +231,7 @@ export default function OverviewSection() {
                     <Icon icon="solar:letter-bold" className="text-white w-4 h-4" width={16} height={16} />
                   </div>
                   <div>
-                    <div className="text-sm font-bold text-gray-900 dark:text-white break-all">razaaffan08@gmail.com</div>
+                    <div className="text-sm font-bold text-gray-900 dark:text-white break-all">haneets18@gmail.com</div>
                   </div>
                 </motion.a>
 
@@ -245,7 +243,7 @@ export default function OverviewSection() {
                     <Icon icon="solar:phone-bold" className="text-white w-4 h-4" width={16} height={16} />
                   </div>
                   <div>
-                    <div className="text-sm font-bold text-gray-900 dark:text-white">+91-9359968907</div>
+                    <div className="text-sm font-bold text-gray-900 dark:text-white">Available on Request</div>
                   </div>
                 </motion.div>
 
@@ -257,7 +255,7 @@ export default function OverviewSection() {
                     <Icon icon="solar:map-point-bold" className="text-white w-4 h-4" width={16} height={16} />
                   </div>
                   <div>
-                    <div className="text-sm font-bold text-gray-900 dark:text-white">Amravati,Maharashtra</div>
+                    <div className="text-sm font-bold text-gray-900 dark:text-white">India</div>
                   </div>
                 </motion.div>
               </div>
