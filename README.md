@@ -1,82 +1,72 @@
-# 🚀 Haneet Singh - Portfolio
+# Haneet Singh — "The Event Stream" Developer Portfolio
 
-A stunning, modern portfolio website built with cutting-edge technologies and beautiful animations inspired by Aceternity UI design principles.
+A 3D, event-driven developer portfolio built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **React Three Fiber**, **@react-three/drei**, **@react-three/postprocessing**, **GSAP + ScrollTrigger**, **Lenis**, and **Framer Motion**.
 
-![Portfolio Preview](https://img.shields.io/badge/Portfolio-Live-brightgreen)
-![Next.js](https://img.shields.io/badge/Next.js-15.3-black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.0-38B2AC)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-11.0-FF0055)
+---
 
-## ✨ Features
+## Architecture & Folder Structure
 
-### 🎨 **Stunning Visual Design**
+```text
+app/
+  layout.tsx            # Fonts (Syne, Space Grotesk, Inter, JetBrains Mono), SEO metadata, JSON-LD Person schema
+  page.tsx              # Main composition (Loader, CustomCursor, FloatingNav, Terminal, 6 pipeline stages)
+  globals.css           # Theme tokens, glassmorphism, perspective grid, noise overlay
+  opengraph-image.tsx   # Dynamic Open Graph social preview card
+  robots.ts             # robots.txt route
+  sitemap.ts            # sitemap.xml route
+components/
+  SmoothScrollProvider.tsx
+  sections/             # HeroSection, AboutSection, SkillsSection, ExperienceSection, ProjectsSection, ContactSection
+  three/                # BrokerCore, PacketStream, PostEffects, HeroCanvas, BrokerPartitionsCanvas, SkillsConstellationCanvas, AckConvergenceCanvas, LazySceneMount
+  ui/                   # GlassCard, SectionHeading, StatCounter, TechChip, ArchitectureDiagram, CaseStudyModal, LoaderOverlay, FloatingNav, CustomCursor, TerminalEasterEgg
+content/
+  data.ts               # Single typed source of truth for all portfolio copy, stats, skills, experience & projects
+lib/
+  sound.ts              # Web Audio synthetic click / hover / ACK sound engine (off by default)
+  useDeviceProfile.ts   # Adaptive DPR, mobile/low-power detection & prefers-reduced-motion handling
+  utils.ts              # Classname merge helper
+public/
+  haneet_fullstack_dev.pdf  # Downloadable resume PDF
+```
 
-- **Dark & Light Theme**: Modern dark & light themes with beautiful gradients
-- **Animated Background**: Floating particles and gradient effects
-- **Glass Morphism**: Beautiful glass effects and backdrop blur
-- **Gradient Text**: Eye-catching gradient text effects
-- **Custom Scrollbar**: Styled scrollbar with gradient colors
+---
 
-### 🎬 **Smooth Animations**
+## Local Setup
 
-- **Framer Motion**: Sophisticated animations powered by Framer Motion
-- **Scroll-triggered Animations**: Elements animate as they come into view
-- **Hover Effects**: Interactive hover animations throughout
-- **Loading Animations**: Beautiful loading and transition effects
-- **Typing Effects**: Dynamic typing animations
+1. Install dependencies:
 
-### 📱 **Responsive Design**
+```bash
+npm install
+```
 
-- **Mobile-First**: Fully responsive across all devices
-- **Touch-Friendly**: Optimized for touch interactions
-- **Fast Loading**: Optimized performance and fast loading times
-- **SEO Optimized**: Proper meta tags and structured data
+2. (Optional) Configure EmailJS in `.env.local` if you want the terminal contact form to send emails directly via EmailJS instead of opening the visitor's mail client:
 
-### 🧩 **Sections**
+```env
+NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
+NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
+```
 
-1. **Hero Section**: Stunning animated introduction with floating particles
-2. **About Me**: Personal information with animated profile card
-3. **Projects**: Interactive project showcase with hover effects
-4. **Skills**: Animated skill bars with technology categories
-5. **Experience**: Professional timeline with achievements
-6. **Contact**: Call-to-action section with contact information
+3. Start the development server:
 
-## 🛠️ Tech Stack
+```bash
+npm run dev
+```
 
-### **Frontend Framework**
+Open `http://localhost:3000`.
 
-- **Next.js 15.3** - React framework with App Router
-- **TypeScript** - Type-safe development
-- **React 18** - Latest React features
+---
 
-### **Styling & Animation**
+## Swapping Content & Resume PDF
 
-- **Tailwind CSS** - Utility-first CSS framework
-- **Framer Motion** - Advanced animations library
-- **CSS Custom Properties** - Dynamic theming
-- **Custom CSS Animations** - Hand-crafted effects
+- **Edit any copy, stats, skills, job history, projects, or contact details:** update [content/data.ts](content/data.ts). Every section reads exclusively from this file.
+- **Swap the resume PDF:** replace `public/haneet_fullstack_dev.pdf` with your updated file (or place a new PDF in `public/` and update `SITE_METADATA.resumePath` in `content/data.ts`).
 
-### **Icons & Assets**
+---
 
-- **Iconifyt** - Beautiful, customizable icons
-- **Google Fonts (Space Grotesk)** - Modern typography
+## Deploying to Vercel
 
-### **Development Tools**
-
-- **ESLint** - Code linting and formatting
-- **PostCSS** - CSS processing
-- **Autoprefixer** - CSS vendor prefixing
-
-## 👨‍💻 Author
-
-**Haneet Singh**
-
-- GitHub: [@haneet000](https://github.com/haneet000)
-- LinkedIn: [LinkedIn](https://linkedin.com/in/haneet-singh0)
-- Email: haneets18@gmail.com
-
-
-**Made with ❤️ and cutting-edge web technologies**
-
-_This portfolio demonstrates modern web development practices and showcases the beauty of well-crafted user interfaces._
+1. Push the repository to GitHub/GitLab.
+2. Import the project in [Vercel](https://vercel.com/new) (Framework Preset: **Next.js**).
+3. Add optional `NEXT_PUBLIC_EMAILJS_*` environment variables if using EmailJS.
+4. Deploy. `sitemap.xml`, `robots.txt`, and `/opengraph-image` are generated automatically by Next.js App Router.
